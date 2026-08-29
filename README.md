@@ -1,47 +1,66 @@
-# hey, i'm hezron 👋
+<div align="left">
 
-**software engineering student @ universiti malaysia sabah**
+# Hezron Llau
 
-i build things for the web — mostly products, experiments, and tools that solve small problems.
+Software engineering student building clean, intentional, and useful tools for the web.  
+Focused on product development, AI integration, and minimalist UI/UX.
 
-currently exploring **full-stack development, AI, product design, and developer tooling.**
+<br>
 
-## what i'm building
+### Currently Building
 
-* 🧠 **Duefy** — AI-powered academic workspace & assignment tracker
-* 🎬 **CapyChill** — movie & series discovery platform
-* 🌙 **Lumis** — a quiet space for reflection, prayer, and journaling
-* 🧭 **SideQuest** — discover events and activities beyond the classroom
-* 🥗 **Nutrio** — privacy-first nutrition tracking
-* 🤖 **Eron OS** — local-first personal AI companion
+- **[Duefy](https://github.com/jerongggsss/Duefy)** — AI-powered academic workspace and deadline tracker.
+- **[Eron OS](https://github.com/jerongggsss/Eron-OS)** — Local-first personal AI companion.
 
-## tech i use
+<br>
 
-```text
-Frontend    → React · Next.js · TypeScript · Tailwind CSS
-Backend     → Node.js · Supabase · PostgreSQL
-AI          → OpenRouter · LLM APIs · OCR
-Tools       → Git · GitHub · Vercel · Netlify
-Design      → Figma · Framer Motion · GSAP
-```
+### Selected Work
 
-## currently learning
+#### Featured
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[CertGO](https://github.com/jerongggsss/CertGO)** | Certificate management and search platform. | `Next.js` `TypeScript` `Supabase` |
+| **[KasiBalik](https://github.com/jerongggsss/KasiBalik)** | Lost and found resolution platform. | `React` `PostgreSQL` `Vercel` |
+| **[Nutrio](https://github.com/jerongggsss/Nutrio)** | Privacy-first nutrition and health tracking. | `TypeScript` `Node.js` `Tailwind` |
 
-`data structures & algorithms` · `networking` · `system design` · `AI engineering`
+#### Experiments & Design
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[CapyChill](https://github.com/jerongggsss/CapyChill)** | Movie and series discovery interface. | `React` `External APIs` |
+| **[Lumis](https://github.com/jerongggsss/Lumis)** | Reflection, prayer, and journaling application. | `UI/UX` `Frontend` |
+| **[Lens Studio](https://github.com/jerongggsss/Lens-Studio)** | Visual storytelling and photography showcase. | `Next.js` `Figma` |
 
-## philosophy
+<br>
 
-> build useful things.
-> keep them simple.
-> make them feel good to use.
+### Technical Arsenal
 
-## find me
+**Languages** 
+TypeScript, JavaScript, Python, C++, Java
 
-🌐 **[hezllau.com](https://hezllau.com)**
-💻 **[github.com/jerongggsss](https://github.com/jerongggsss)**
+**Frameworks & Libraries** 
+Next.js, React, Tailwind CSS
 
----
+**Data & Backend** 
+Supabase, PostgreSQL, Node.js
 
-<p align="center">
-  <sub>built with curiosity & too much caffeine ☕</sub>
-</p>
+**AI & Automation** 
+OpenRouter, LLM APIs, OCR integration
+
+**Infrastructure & Tools** 
+Git, Vercel, Figma, AppSheet
+
+<br>
+
+### Exploring
+
+Currently deepening my understanding of **System Design**, **Data Structures & Algorithms**, and **Full-stack Architecture** to build more resilient applications.
+
+<br>
+
+> Build useful things. Keep them simple. Make them feel good to use.
+
+<br>
+
+[hezllau.com](https://hezllau.my) · [GitHub](https://github.com/jerongggsss) · [LinkedIn](#)
+
+</div>
