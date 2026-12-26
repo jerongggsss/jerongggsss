@@ -1,0 +1,1298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Hezron Llau — Software Engineering">
+  <title>Hezron Llau — Software Engineering</title>
+  <desc>Animated red and orange raining code header banner for Hezron Llau, Software Engineering.</desc>
+
+  <defs>
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="1196" height="276" rx="16" ry="16" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090607" />
+      <stop offset="50%" stop-color="#14090A" />
+      <stop offset="100%" stop-color="#0D0809" />
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#DC2626" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#090607" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="centerVignette" cx="50%" cy="50%" r="46%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#0B0607" stop-opacity="0.93" />
+      <stop offset="55%" stop-color="#0D0708" stop-opacity="0.78" />
+      <stop offset="82%" stop-color="#0D0708" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0D0708" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0" />
+      <stop offset="20%" stop-color="#EF4444" stop-opacity="1" />
+      <stop offset="50%" stop-color="#F97316" stop-opacity="1" />
+      <stop offset="80%" stop-color="#FB923C" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="50%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+
+    <linearGradient id="subtitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDBA74" />
+      <stop offset="50%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#F97316" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+
+    <filter id="emberGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="titleGlow" x="-10%" y="-25%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#EA580C" flood-opacity="0.45" />
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  <style>
+    .rain {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      text-anchor: middle;
+      animation-name: rainFall;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      will-change: transform;
+    }
+    .back {
+      font-size: 11px;
+      fill: #991B1B;
+      opacity: 0.30;
+    }
+    .mid {
+      font-size: 13px;
+      fill: #DC2626;
+      opacity: 0.48;
+    }
+    .mid .warm {
+      fill: #F97316;
+      opacity: 0.85;
+    }
+    .mid .head {
+      fill: #FDBA74;
+      font-weight: 700;
+      opacity: 0.95;
+    }
+    .front {
+      font-size: 14px;
+      font-weight: 600;
+      fill: #EF4444;
+      opacity: 0.62;
+    }
+    .front .warm {
+      fill: #F97316;
+      opacity: 0.9;
+    }
+    .front .head {
+      fill: #FFF7ED;
+      font-weight: 700;
+      opacity: 1;
+    }
+    .pulse {
+      animation: glowPulse 4.5s ease-in-out infinite;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 64px;
+      font-weight: 800;
+      fill: #FFFFFF;
+      text-anchor: middle;
+      letter-spacing: 1.5px;
+    }
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 21px;
+      font-weight: 600;
+      fill: url(#subtitleGrad);
+      text-anchor: middle;
+      letter-spacing: 5px;
+    }
+    @keyframes rainFall {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(320px); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rain, .pulse { animation: none !important; }
+    }
+    .c1 { animation-duration: 11.8s; animation-delay: -2.1s; }
+    .c2 { animation-duration: 10.4s; animation-delay: -6.5s; }
+    .c3 { animation-duration: 12.4s; animation-delay: -4.0s; }
+    .c4 { animation-duration: 10.9s; animation-delay: -8.2s; }
+    .c5 { animation-duration: 12.8s; animation-delay: -1.7s; }
+    .c6 { animation-duration: 11.2s; animation-delay: -5.9s; }
+    .c7 { animation-duration: 12.1s; animation-delay: -3.4s; }
+    .c8 { animation-duration: 10.6s; animation-delay: -7.8s; }
+    .c9 { animation-duration: 12.6s; animation-delay: -0.9s; }
+    .c10 { animation-duration: 11.4s; animation-delay: -6.1s; }
+    .c11 { animation-duration: 10.2s; animation-delay: -4.5s; }
+    .c12 { animation-duration: 11.9s; animation-delay: -8.9s; }
+    .c13 { animation-duration: 7.4s; animation-delay: -1.2s; }
+    .c14 { animation-duration: 6.6s; animation-delay: -4.8s; }
+    .c15 { animation-duration: 8.1s; animation-delay: -2.9s; }
+    .c16 { animation-duration: 7.8s; animation-delay: -5.6s; }
+    .c17 { animation-duration: 8.6s; animation-delay: -0.7s; }
+    .c18 { animation-duration: 8.9s; animation-delay: -6.3s; }
+    .c19 { animation-duration: 8.5s; animation-delay: -3.1s; }
+    .c20 { animation-duration: 7.9s; animation-delay: -5.2s; }
+    .c21 { animation-duration: 7.1s; animation-delay: -1.8s; }
+    .c22 { animation-duration: 6.8s; animation-delay: -4.3s; }
+    .c23 { animation-duration: 7.6s; animation-delay: -2.4s; }
+    .c24 { animation-duration: 6.9s; animation-delay: -5.9s; }
+    .c25 { animation-duration: 5.2s; animation-delay: -0.8s; }
+    .c26 { animation-duration: 5.9s; animation-delay: -3.5s; }
+    .c27 { animation-duration: 4.9s; animation-delay: -1.9s; }
+    .c28 { animation-duration: 6.1s; animation-delay: -4.4s; }
+    .c29 { animation-duration: 6.0s; animation-delay: -2.6s; }
+    .c30 { animation-duration: 5.1s; animation-delay: -0.5s; }
+    .c31 { animation-duration: 5.7s; animation-delay: -3.9s; }
+    .c32 { animation-duration: 4.8s; animation-delay: -2.1s; }
+  </style>
+
+  <!-- Clipped Banner Content -->
+  <g clip-path="url(#bannerClip)">
+    <!-- Terminal Dark Background & Warm Glow -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#ambientGlow)" class="pulse" />
+
+    <!-- Raining Code Columns -->
+    <g aria-hidden="true">
+      <g class="rain back c1">
+        <text x="22" y="-300">0</text>
+        <text x="22" y="-280">1</text>
+        <text x="22" y="-260">{</text>
+        <text x="22" y="-240">}</text>
+        <text x="22" y="-220">&lt;/&gt;</text>
+        <text x="22" y="-200">0x</text>
+        <text x="22" y="-180">F4</text>
+        <text x="22" y="-160">;</text>
+        <text x="22" y="-140">=&gt;</text>
+        <text x="22" y="-120">1</text>
+        <text x="22" y="-100">0</text>
+        <text x="22" y="-80">AF</text>
+        <text x="22" y="-60">::</text>
+        <text x="22" y="-40">[]</text>
+        <text x="22" y="-20">++</text>
+        <text x="22" y="0">7C</text>
+        <text x="22" y="20">0</text>
+        <text x="22" y="40">1</text>
+        <text x="22" y="60">{</text>
+        <text x="22" y="80">}</text>
+        <text x="22" y="100">&lt;/&gt;</text>
+        <text x="22" y="120">0x</text>
+        <text x="22" y="140">F4</text>
+        <text x="22" y="160">;</text>
+        <text x="22" y="180">=&gt;</text>
+        <text x="22" y="200">1</text>
+        <text x="22" y="220">0</text>
+        <text x="22" y="240">AF</text>
+        <text x="22" y="260">::</text>
+        <text x="22" y="280">[]</text>
+        <text x="22" y="300">++</text>
+        <text x="22" y="320">7C</text>
+      </g>
+      <g class="rain back c2">
+        <text x="118" y="-300">()</text>
+        <text x="118" y="-280">01</text>
+        <text x="118" y="-260">C9</text>
+        <text x="118" y="-240">;</text>
+        <text x="118" y="-220">{</text>
+        <text x="118" y="-200">}</text>
+        <text x="118" y="-180">//</text>
+        <text x="118" y="-160">1</text>
+        <text x="118" y="-140">0</text>
+        <text x="118" y="-120">E7</text>
+        <text x="118" y="-100">!=</text>
+        <text x="118" y="-80">0x</text>
+        <text x="118" y="-60">1A</text>
+        <text x="118" y="-40">1</text>
+        <text x="118" y="-20">0</text>
+        <text x="118" y="0">=&gt;</text>
+        <text x="118" y="20">()</text>
+        <text x="118" y="40">01</text>
+        <text x="118" y="60">C9</text>
+        <text x="118" y="80">;</text>
+        <text x="118" y="100">{</text>
+        <text x="118" y="120">}</text>
+        <text x="118" y="140">//</text>
+        <text x="118" y="160">1</text>
+        <text x="118" y="180">0</text>
+        <text x="118" y="200">E7</text>
+        <text x="118" y="220">!=</text>
+        <text x="118" y="240">0x</text>
+        <text x="118" y="260">1A</text>
+        <text x="118" y="280">1</text>
+        <text x="118" y="300">0</text>
+        <text x="118" y="320">=&gt;</text>
+      </g>
+      <g class="rain back c3">
+        <text x="216" y="-300">{</text>
+        <text x="216" y="-280">}</text>
+        <text x="216" y="-260">1</text>
+        <text x="216" y="-240">0</text>
+        <text x="216" y="-220">[]</text>
+        <text x="216" y="-200">;</text>
+        <text x="216" y="-180">=&gt;</text>
+        <text x="216" y="-160">B2</text>
+        <text x="216" y="-140">11</text>
+        <text x="216" y="-120">00</text>
+        <text x="216" y="-100">&lt;/&gt;</text>
+        <text x="216" y="-80">0</text>
+        <text x="216" y="-60">1</text>
+        <text x="216" y="-40">0x</text>
+        <text x="216" y="-20">9F</text>
+        <text x="216" y="0">==</text>
+        <text x="216" y="20">{</text>
+        <text x="216" y="40">}</text>
+        <text x="216" y="60">1</text>
+        <text x="216" y="80">0</text>
+        <text x="216" y="100">[]</text>
+        <text x="216" y="120">;</text>
+        <text x="216" y="140">=&gt;</text>
+        <text x="216" y="160">B2</text>
+        <text x="216" y="180">11</text>
+        <text x="216" y="200">00</text>
+        <text x="216" y="220">&lt;/&gt;</text>
+        <text x="216" y="240">0</text>
+        <text x="216" y="260">1</text>
+        <text x="216" y="280">0x</text>
+        <text x="216" y="300">9F</text>
+        <text x="216" y="320">==</text>
+      </g>
+      <g class="rain back c4">
+        <text x="318" y="-300">{</text>
+        <text x="318" y="-280">}</text>
+        <text x="318" y="-260">;</text>
+        <text x="318" y="-240">0x</text>
+        <text x="318" y="-220">FF</text>
+        <text x="318" y="-200">=&gt;</text>
+        <text x="318" y="-180">0</text>
+        <text x="318" y="-160">1</text>
+        <text x="318" y="-140">::</text>
+        <text x="318" y="-120">&lt;/&gt;</text>
+        <text x="318" y="-100">3D</text>
+        <text x="318" y="-80">()</text>
+        <text x="318" y="-60">++</text>
+        <text x="318" y="-40">0A</text>
+        <text x="318" y="-20">01</text>
+        <text x="318" y="0">10</text>
+        <text x="318" y="20">{</text>
+        <text x="318" y="40">}</text>
+        <text x="318" y="60">;</text>
+        <text x="318" y="80">0x</text>
+        <text x="318" y="100">FF</text>
+        <text x="318" y="120">=&gt;</text>
+        <text x="318" y="140">0</text>
+        <text x="318" y="160">1</text>
+        <text x="318" y="180">::</text>
+        <text x="318" y="200">&lt;/&gt;</text>
+        <text x="318" y="220">3D</text>
+        <text x="318" y="240">()</text>
+        <text x="318" y="260">++</text>
+        <text x="318" y="280">0A</text>
+        <text x="318" y="300">01</text>
+        <text x="318" y="320">10</text>
+      </g>
+      <g class="rain back c5">
+        <text x="418" y="-300">}</text>
+        <text x="418" y="-280">0</text>
+        <text x="418" y="-260">1</text>
+        <text x="418" y="-240">&lt;/&gt;</text>
+        <text x="418" y="-220">;</text>
+        <text x="418" y="-200">0x</text>
+        <text x="418" y="-180">D8</text>
+        <text x="418" y="-160">!=</text>
+        <text x="418" y="-140">[]</text>
+        <text x="418" y="-120">01</text>
+        <text x="418" y="-100">E2</text>
+        <text x="418" y="-80">1</text>
+        <text x="418" y="-60">0</text>
+        <text x="418" y="-40">7F</text>
+        <text x="418" y="-20">=&gt;</text>
+        <text x="418" y="0">{</text>
+        <text x="418" y="20">}</text>
+        <text x="418" y="40">0</text>
+        <text x="418" y="60">1</text>
+        <text x="418" y="80">&lt;/&gt;</text>
+        <text x="418" y="100">;</text>
+        <text x="418" y="120">0x</text>
+        <text x="418" y="140">D8</text>
+        <text x="418" y="160">!=</text>
+        <text x="418" y="180">[]</text>
+        <text x="418" y="200">01</text>
+        <text x="418" y="220">E2</text>
+        <text x="418" y="240">1</text>
+        <text x="418" y="260">0</text>
+        <text x="418" y="280">7F</text>
+        <text x="418" y="300">=&gt;</text>
+        <text x="418" y="320">{</text>
+      </g>
+      <g class="rain back c6">
+        <text x="520" y="-300">1</text>
+        <text x="520" y="-280">::</text>
+        <text x="520" y="-260">0x</text>
+        <text x="520" y="-240">A5</text>
+        <text x="520" y="-220">()</text>
+        <text x="520" y="-200">;</text>
+        <text x="520" y="-180">1</text>
+        <text x="520" y="-160">0</text>
+        <text x="520" y="-140">{</text>
+        <text x="520" y="-120">}</text>
+        <text x="520" y="-100">=&gt;</text>
+        <text x="520" y="-80">4B</text>
+        <text x="520" y="-60">&lt;/&gt;</text>
+        <text x="520" y="-40">10</text>
+        <text x="520" y="-20">C1</text>
+        <text x="520" y="0">0</text>
+        <text x="520" y="20">1</text>
+        <text x="520" y="40">::</text>
+        <text x="520" y="60">0x</text>
+        <text x="520" y="80">A5</text>
+        <text x="520" y="100">()</text>
+        <text x="520" y="120">;</text>
+        <text x="520" y="140">1</text>
+        <text x="520" y="160">0</text>
+        <text x="520" y="180">{</text>
+        <text x="520" y="200">}</text>
+        <text x="520" y="220">=&gt;</text>
+        <text x="520" y="240">4B</text>
+        <text x="520" y="260">&lt;/&gt;</text>
+        <text x="520" y="280">10</text>
+        <text x="520" y="300">C1</text>
+        <text x="520" y="320">0</text>
+      </g>
+      <g class="rain back c7">
+        <text x="680" y="-300">;</text>
+        <text x="680" y="-280">=&gt;</text>
+        <text x="680" y="-260">1</text>
+        <text x="680" y="-240">0</text>
+        <text x="680" y="-220">AF</text>
+        <text x="680" y="-200">::</text>
+        <text x="680" y="-180">[]</text>
+        <text x="680" y="-160">++</text>
+        <text x="680" y="-140">7C</text>
+        <text x="680" y="-120">0</text>
+        <text x="680" y="-100">1</text>
+        <text x="680" y="-80">{</text>
+        <text x="680" y="-60">}</text>
+        <text x="680" y="-40">&lt;/&gt;</text>
+        <text x="680" y="-20">0x</text>
+        <text x="680" y="0">F4</text>
+        <text x="680" y="20">;</text>
+        <text x="680" y="40">=&gt;</text>
+        <text x="680" y="60">1</text>
+        <text x="680" y="80">0</text>
+        <text x="680" y="100">AF</text>
+        <text x="680" y="120">::</text>
+        <text x="680" y="140">[]</text>
+        <text x="680" y="160">++</text>
+        <text x="680" y="180">7C</text>
+        <text x="680" y="200">0</text>
+        <text x="680" y="220">1</text>
+        <text x="680" y="240">{</text>
+        <text x="680" y="260">}</text>
+        <text x="680" y="280">&lt;/&gt;</text>
+        <text x="680" y="300">0x</text>
+        <text x="680" y="320">F4</text>
+      </g>
+      <g class="rain back c8">
+        <text x="782" y="-300">01</text>
+        <text x="782" y="-280">C9</text>
+        <text x="782" y="-260">;</text>
+        <text x="782" y="-240">{</text>
+        <text x="782" y="-220">}</text>
+        <text x="782" y="-200">//</text>
+        <text x="782" y="-180">1</text>
+        <text x="782" y="-160">0</text>
+        <text x="782" y="-140">E7</text>
+        <text x="782" y="-120">!=</text>
+        <text x="782" y="-100">0x</text>
+        <text x="782" y="-80">1A</text>
+        <text x="782" y="-60">1</text>
+        <text x="782" y="-40">0</text>
+        <text x="782" y="-20">=&gt;</text>
+        <text x="782" y="0">()</text>
+        <text x="782" y="20">01</text>
+        <text x="782" y="40">C9</text>
+        <text x="782" y="60">;</text>
+        <text x="782" y="80">{</text>
+        <text x="782" y="100">}</text>
+        <text x="782" y="120">//</text>
+        <text x="782" y="140">1</text>
+        <text x="782" y="160">0</text>
+        <text x="782" y="180">E7</text>
+        <text x="782" y="200">!=</text>
+        <text x="782" y="220">0x</text>
+        <text x="782" y="240">1A</text>
+        <text x="782" y="260">1</text>
+        <text x="782" y="280">0</text>
+        <text x="782" y="300">=&gt;</text>
+        <text x="782" y="320">()</text>
+      </g>
+      <g class="rain back c9">
+        <text x="884" y="-300">1</text>
+        <text x="884" y="-280">0x</text>
+        <text x="884" y="-260">9F</text>
+        <text x="884" y="-240">==</text>
+        <text x="884" y="-220">{</text>
+        <text x="884" y="-200">}</text>
+        <text x="884" y="-180">1</text>
+        <text x="884" y="-160">0</text>
+        <text x="884" y="-140">[]</text>
+        <text x="884" y="-120">;</text>
+        <text x="884" y="-100">=&gt;</text>
+        <text x="884" y="-80">B2</text>
+        <text x="884" y="-60">11</text>
+        <text x="884" y="-40">00</text>
+        <text x="884" y="-20">&lt;/&gt;</text>
+        <text x="884" y="0">0</text>
+        <text x="884" y="20">1</text>
+        <text x="884" y="40">0x</text>
+        <text x="884" y="60">9F</text>
+        <text x="884" y="80">==</text>
+        <text x="884" y="100">{</text>
+        <text x="884" y="120">}</text>
+        <text x="884" y="140">1</text>
+        <text x="884" y="160">0</text>
+        <text x="884" y="180">[]</text>
+        <text x="884" y="200">;</text>
+        <text x="884" y="220">=&gt;</text>
+        <text x="884" y="240">B2</text>
+        <text x="884" y="260">11</text>
+        <text x="884" y="280">00</text>
+        <text x="884" y="300">&lt;/&gt;</text>
+        <text x="884" y="320">0</text>
+      </g>
+      <g class="rain back c10">
+        <text x="984" y="-300">FF</text>
+        <text x="984" y="-280">=&gt;</text>
+        <text x="984" y="-260">0</text>
+        <text x="984" y="-240">1</text>
+        <text x="984" y="-220">::</text>
+        <text x="984" y="-200">&lt;/&gt;</text>
+        <text x="984" y="-180">3D</text>
+        <text x="984" y="-160">()</text>
+        <text x="984" y="-140">++</text>
+        <text x="984" y="-120">0A</text>
+        <text x="984" y="-100">01</text>
+        <text x="984" y="-80">10</text>
+        <text x="984" y="-60">{</text>
+        <text x="984" y="-40">}</text>
+        <text x="984" y="-20">;</text>
+        <text x="984" y="0">0x</text>
+        <text x="984" y="20">FF</text>
+        <text x="984" y="40">=&gt;</text>
+        <text x="984" y="60">0</text>
+        <text x="984" y="80">1</text>
+        <text x="984" y="100">::</text>
+        <text x="984" y="120">&lt;/&gt;</text>
+        <text x="984" y="140">3D</text>
+        <text x="984" y="160">()</text>
+        <text x="984" y="180">++</text>
+        <text x="984" y="200">0A</text>
+        <text x="984" y="220">01</text>
+        <text x="984" y="240">10</text>
+        <text x="984" y="260">{</text>
+        <text x="984" y="280">}</text>
+        <text x="984" y="300">;</text>
+        <text x="984" y="320">0x</text>
+      </g>
+      <g class="rain back c11">
+        <text x="1082" y="-300">0</text>
+        <text x="1082" y="-280">7F</text>
+        <text x="1082" y="-260">=&gt;</text>
+        <text x="1082" y="-240">{</text>
+        <text x="1082" y="-220">}</text>
+        <text x="1082" y="-200">0</text>
+        <text x="1082" y="-180">1</text>
+        <text x="1082" y="-160">&lt;/&gt;</text>
+        <text x="1082" y="-140">;</text>
+        <text x="1082" y="-120">0x</text>
+        <text x="1082" y="-100">D8</text>
+        <text x="1082" y="-80">!=</text>
+        <text x="1082" y="-60">[]</text>
+        <text x="1082" y="-40">01</text>
+        <text x="1082" y="-20">E2</text>
+        <text x="1082" y="0">1</text>
+        <text x="1082" y="20">0</text>
+        <text x="1082" y="40">7F</text>
+        <text x="1082" y="60">=&gt;</text>
+        <text x="1082" y="80">{</text>
+        <text x="1082" y="100">}</text>
+        <text x="1082" y="120">0</text>
+        <text x="1082" y="140">1</text>
+        <text x="1082" y="160">&lt;/&gt;</text>
+        <text x="1082" y="180">;</text>
+        <text x="1082" y="200">0x</text>
+        <text x="1082" y="220">D8</text>
+        <text x="1082" y="240">!=</text>
+        <text x="1082" y="260">[]</text>
+        <text x="1082" y="280">01</text>
+        <text x="1082" y="300">E2</text>
+        <text x="1082" y="320">1</text>
+      </g>
+      <g class="rain back c12">
+        <text x="1174" y="-300">0x</text>
+        <text x="1174" y="-280">A5</text>
+        <text x="1174" y="-260">()</text>
+        <text x="1174" y="-240">;</text>
+        <text x="1174" y="-220">1</text>
+        <text x="1174" y="-200">0</text>
+        <text x="1174" y="-180">{</text>
+        <text x="1174" y="-160">}</text>
+        <text x="1174" y="-140">=&gt;</text>
+        <text x="1174" y="-120">4B</text>
+        <text x="1174" y="-100">&lt;/&gt;</text>
+        <text x="1174" y="-80">10</text>
+        <text x="1174" y="-60">C1</text>
+        <text x="1174" y="-40">0</text>
+        <text x="1174" y="-20">1</text>
+        <text x="1174" y="0">::</text>
+        <text x="1174" y="20">0x</text>
+        <text x="1174" y="40">A5</text>
+        <text x="1174" y="60">()</text>
+        <text x="1174" y="80">;</text>
+        <text x="1174" y="100">1</text>
+        <text x="1174" y="120">0</text>
+        <text x="1174" y="140">{</text>
+        <text x="1174" y="160">}</text>
+        <text x="1174" y="180">=&gt;</text>
+        <text x="1174" y="200">4B</text>
+        <text x="1174" y="220">&lt;/&gt;</text>
+        <text x="1174" y="240">10</text>
+        <text x="1174" y="260">C1</text>
+        <text x="1174" y="280">0</text>
+        <text x="1174" y="300">1</text>
+        <text x="1174" y="320">::</text>
+      </g>
+      <g class="rain mid c13">
+        <text x="68" y="-300">0</text>
+        <text x="68" y="-280">1</text>
+        <text x="68" y="-260">0x</text>
+        <text x="68" y="-240">9F</text>
+        <text x="68" y="-220">==</text>
+        <text x="68" y="-200">{</text>
+        <text x="68" y="-180">}</text>
+        <text x="68" y="-160">1</text>
+        <text x="68" y="-140">0</text>
+        <text x="68" y="-120">[]</text>
+        <text x="68" y="-100">;</text>
+        <text x="68" y="-80">=&gt;</text>
+        <text x="68" y="-60">B2</text>
+        <text x="68" y="-40" class="warm">11</text>
+        <text x="68" y="-20" class="warm">00</text>
+        <text x="68" y="0" class="head">&lt;/&gt;</text>
+        <text x="68" y="20">0</text>
+        <text x="68" y="40">1</text>
+        <text x="68" y="60">0x</text>
+        <text x="68" y="80">9F</text>
+        <text x="68" y="100">==</text>
+        <text x="68" y="120">{</text>
+        <text x="68" y="140">}</text>
+        <text x="68" y="160">1</text>
+        <text x="68" y="180">0</text>
+        <text x="68" y="200">[]</text>
+        <text x="68" y="220">;</text>
+        <text x="68" y="240">=&gt;</text>
+        <text x="68" y="260">B2</text>
+        <text x="68" y="280" class="warm">11</text>
+        <text x="68" y="300" class="warm">00</text>
+        <text x="68" y="320" class="head">&lt;/&gt;</text>
+      </g>
+      <g class="rain mid c14">
+        <text x="168" y="-300">;</text>
+        <text x="168" y="-280">0x</text>
+        <text x="168" y="-260">FF</text>
+        <text x="168" y="-240">=&gt;</text>
+        <text x="168" y="-220">0</text>
+        <text x="168" y="-200">1</text>
+        <text x="168" y="-180">::</text>
+        <text x="168" y="-160">&lt;/&gt;</text>
+        <text x="168" y="-140">3D</text>
+        <text x="168" y="-120">()</text>
+        <text x="168" y="-100">++</text>
+        <text x="168" y="-80">0A</text>
+        <text x="168" y="-60">01</text>
+        <text x="168" y="-40" class="warm">10</text>
+        <text x="168" y="-20" class="warm">{</text>
+        <text x="168" y="0" class="head">}</text>
+        <text x="168" y="20">;</text>
+        <text x="168" y="40">0x</text>
+        <text x="168" y="60">FF</text>
+        <text x="168" y="80">=&gt;</text>
+        <text x="168" y="100">0</text>
+        <text x="168" y="120">1</text>
+        <text x="168" y="140">::</text>
+        <text x="168" y="160">&lt;/&gt;</text>
+        <text x="168" y="180">3D</text>
+        <text x="168" y="200">()</text>
+        <text x="168" y="220">++</text>
+        <text x="168" y="240">0A</text>
+        <text x="168" y="260">01</text>
+        <text x="168" y="280" class="warm">10</text>
+        <text x="168" y="300" class="warm">{</text>
+        <text x="168" y="320" class="head">}</text>
+      </g>
+      <g class="rain mid c15">
+        <text x="268" y="-300">1</text>
+        <text x="268" y="-280">0</text>
+        <text x="268" y="-260">7F</text>
+        <text x="268" y="-240">=&gt;</text>
+        <text x="268" y="-220">{</text>
+        <text x="268" y="-200">}</text>
+        <text x="268" y="-180">0</text>
+        <text x="268" y="-160">1</text>
+        <text x="268" y="-140">&lt;/&gt;</text>
+        <text x="268" y="-120">;</text>
+        <text x="268" y="-100">0x</text>
+        <text x="268" y="-80">D8</text>
+        <text x="268" y="-60">!=</text>
+        <text x="268" y="-40" class="warm">[]</text>
+        <text x="268" y="-20" class="warm">01</text>
+        <text x="268" y="0" class="head">E2</text>
+        <text x="268" y="20">1</text>
+        <text x="268" y="40">0</text>
+        <text x="268" y="60">7F</text>
+        <text x="268" y="80">=&gt;</text>
+        <text x="268" y="100">{</text>
+        <text x="268" y="120">}</text>
+        <text x="268" y="140">0</text>
+        <text x="268" y="160">1</text>
+        <text x="268" y="180">&lt;/&gt;</text>
+        <text x="268" y="200">;</text>
+        <text x="268" y="220">0x</text>
+        <text x="268" y="240">D8</text>
+        <text x="268" y="260">!=</text>
+        <text x="268" y="280" class="warm">[]</text>
+        <text x="268" y="300" class="warm">01</text>
+        <text x="268" y="320" class="head">E2</text>
+      </g>
+      <g class="rain mid c16">
+        <text x="368" y="-300">()</text>
+        <text x="368" y="-280">;</text>
+        <text x="368" y="-260">1</text>
+        <text x="368" y="-240">0</text>
+        <text x="368" y="-220">{</text>
+        <text x="368" y="-200">}</text>
+        <text x="368" y="-180">=&gt;</text>
+        <text x="368" y="-160">4B</text>
+        <text x="368" y="-140">&lt;/&gt;</text>
+        <text x="368" y="-120">10</text>
+        <text x="368" y="-100">C1</text>
+        <text x="368" y="-80">0</text>
+        <text x="368" y="-60">1</text>
+        <text x="368" y="-40" class="warm">::</text>
+        <text x="368" y="-20" class="warm">0x</text>
+        <text x="368" y="0" class="head">A5</text>
+        <text x="368" y="20">()</text>
+        <text x="368" y="40">;</text>
+        <text x="368" y="60">1</text>
+        <text x="368" y="80">0</text>
+        <text x="368" y="100">{</text>
+        <text x="368" y="120">}</text>
+        <text x="368" y="140">=&gt;</text>
+        <text x="368" y="160">4B</text>
+        <text x="368" y="180">&lt;/&gt;</text>
+        <text x="368" y="200">10</text>
+        <text x="368" y="220">C1</text>
+        <text x="368" y="240">0</text>
+        <text x="368" y="260">1</text>
+        <text x="368" y="280" class="warm">::</text>
+        <text x="368" y="300" class="warm">0x</text>
+        <text x="368" y="320" class="head">A5</text>
+      </g>
+      <g class="rain mid c17">
+        <text x="468" y="-300">}</text>
+        <text x="468" y="-280">&lt;/&gt;</text>
+        <text x="468" y="-260">0x</text>
+        <text x="468" y="-240">F4</text>
+        <text x="468" y="-220">;</text>
+        <text x="468" y="-200">=&gt;</text>
+        <text x="468" y="-180">1</text>
+        <text x="468" y="-160">0</text>
+        <text x="468" y="-140">AF</text>
+        <text x="468" y="-120">::</text>
+        <text x="468" y="-100">[]</text>
+        <text x="468" y="-80">++</text>
+        <text x="468" y="-60">7C</text>
+        <text x="468" y="-40" class="warm">0</text>
+        <text x="468" y="-20" class="warm">1</text>
+        <text x="468" y="0" class="head">{</text>
+        <text x="468" y="20">}</text>
+        <text x="468" y="40">&lt;/&gt;</text>
+        <text x="468" y="60">0x</text>
+        <text x="468" y="80">F4</text>
+        <text x="468" y="100">;</text>
+        <text x="468" y="120">=&gt;</text>
+        <text x="468" y="140">1</text>
+        <text x="468" y="160">0</text>
+        <text x="468" y="180">AF</text>
+        <text x="468" y="200">::</text>
+        <text x="468" y="220">[]</text>
+        <text x="468" y="240">++</text>
+        <text x="468" y="260">7C</text>
+        <text x="468" y="280" class="warm">0</text>
+        <text x="468" y="300" class="warm">1</text>
+        <text x="468" y="320" class="head">{</text>
+      </g>
+      <g class="rain mid c18">
+        <text x="574" y="-300">=&gt;</text>
+        <text x="574" y="-280">()</text>
+        <text x="574" y="-260">01</text>
+        <text x="574" y="-240">C9</text>
+        <text x="574" y="-220">;</text>
+        <text x="574" y="-200">{</text>
+        <text x="574" y="-180">}</text>
+        <text x="574" y="-160">//</text>
+        <text x="574" y="-140">1</text>
+        <text x="574" y="-120">0</text>
+        <text x="574" y="-100">E7</text>
+        <text x="574" y="-80">!=</text>
+        <text x="574" y="-60">0x</text>
+        <text x="574" y="-40" class="warm">1A</text>
+        <text x="574" y="-20" class="warm">1</text>
+        <text x="574" y="0" class="head">0</text>
+        <text x="574" y="20">=&gt;</text>
+        <text x="574" y="40">()</text>
+        <text x="574" y="60">01</text>
+        <text x="574" y="80">C9</text>
+        <text x="574" y="100">;</text>
+        <text x="574" y="120">{</text>
+        <text x="574" y="140">}</text>
+        <text x="574" y="160">//</text>
+        <text x="574" y="180">1</text>
+        <text x="574" y="200">0</text>
+        <text x="574" y="220">E7</text>
+        <text x="574" y="240">!=</text>
+        <text x="574" y="260">0x</text>
+        <text x="574" y="280" class="warm">1A</text>
+        <text x="574" y="300" class="warm">1</text>
+        <text x="574" y="320" class="head">0</text>
+      </g>
+      <g class="rain mid c19">
+        <text x="628" y="-300">{</text>
+        <text x="628" y="-280">}</text>
+        <text x="628" y="-260">1</text>
+        <text x="628" y="-240">0</text>
+        <text x="628" y="-220">[]</text>
+        <text x="628" y="-200">;</text>
+        <text x="628" y="-180">=&gt;</text>
+        <text x="628" y="-160">B2</text>
+        <text x="628" y="-140">11</text>
+        <text x="628" y="-120">00</text>
+        <text x="628" y="-100">&lt;/&gt;</text>
+        <text x="628" y="-80">0</text>
+        <text x="628" y="-60">1</text>
+        <text x="628" y="-40" class="warm">0x</text>
+        <text x="628" y="-20" class="warm">9F</text>
+        <text x="628" y="0" class="head">==</text>
+        <text x="628" y="20">{</text>
+        <text x="628" y="40">}</text>
+        <text x="628" y="60">1</text>
+        <text x="628" y="80">0</text>
+        <text x="628" y="100">[]</text>
+        <text x="628" y="120">;</text>
+        <text x="628" y="140">=&gt;</text>
+        <text x="628" y="160">B2</text>
+        <text x="628" y="180">11</text>
+        <text x="628" y="200">00</text>
+        <text x="628" y="220">&lt;/&gt;</text>
+        <text x="628" y="240">0</text>
+        <text x="628" y="260">1</text>
+        <text x="628" y="280" class="warm">0x</text>
+        <text x="628" y="300" class="warm">9F</text>
+        <text x="628" y="320" class="head">==</text>
+      </g>
+      <g class="rain mid c20">
+        <text x="732" y="-300">01</text>
+        <text x="732" y="-280">10</text>
+        <text x="732" y="-260">{</text>
+        <text x="732" y="-240">}</text>
+        <text x="732" y="-220">;</text>
+        <text x="732" y="-200">0x</text>
+        <text x="732" y="-180">FF</text>
+        <text x="732" y="-160">=&gt;</text>
+        <text x="732" y="-140">0</text>
+        <text x="732" y="-120">1</text>
+        <text x="732" y="-100">::</text>
+        <text x="732" y="-80">&lt;/&gt;</text>
+        <text x="732" y="-60">3D</text>
+        <text x="732" y="-40" class="warm">()</text>
+        <text x="732" y="-20" class="warm">++</text>
+        <text x="732" y="0" class="head">0A</text>
+        <text x="732" y="20">01</text>
+        <text x="732" y="40">10</text>
+        <text x="732" y="60">{</text>
+        <text x="732" y="80">}</text>
+        <text x="732" y="100">;</text>
+        <text x="732" y="120">0x</text>
+        <text x="732" y="140">FF</text>
+        <text x="732" y="160">=&gt;</text>
+        <text x="732" y="180">0</text>
+        <text x="732" y="200">1</text>
+        <text x="732" y="220">::</text>
+        <text x="732" y="240">&lt;/&gt;</text>
+        <text x="732" y="260">3D</text>
+        <text x="732" y="280" class="warm">()</text>
+        <text x="732" y="300" class="warm">++</text>
+        <text x="732" y="320" class="head">0A</text>
+      </g>
+      <g class="rain mid c21">
+        <text x="832" y="-300">{</text>
+        <text x="832" y="-280">}</text>
+        <text x="832" y="-260">0</text>
+        <text x="832" y="-240">1</text>
+        <text x="832" y="-220">&lt;/&gt;</text>
+        <text x="832" y="-200">;</text>
+        <text x="832" y="-180">0x</text>
+        <text x="832" y="-160">D8</text>
+        <text x="832" y="-140">!=</text>
+        <text x="832" y="-120">[]</text>
+        <text x="832" y="-100">01</text>
+        <text x="832" y="-80">E2</text>
+        <text x="832" y="-60">1</text>
+        <text x="832" y="-40" class="warm">0</text>
+        <text x="832" y="-20" class="warm">7F</text>
+        <text x="832" y="0" class="head">=&gt;</text>
+        <text x="832" y="20">{</text>
+        <text x="832" y="40">}</text>
+        <text x="832" y="60">0</text>
+        <text x="832" y="80">1</text>
+        <text x="832" y="100">&lt;/&gt;</text>
+        <text x="832" y="120">;</text>
+        <text x="832" y="140">0x</text>
+        <text x="832" y="160">D8</text>
+        <text x="832" y="180">!=</text>
+        <text x="832" y="200">[]</text>
+        <text x="832" y="220">01</text>
+        <text x="832" y="240">E2</text>
+        <text x="832" y="260">1</text>
+        <text x="832" y="280" class="warm">0</text>
+        <text x="832" y="300" class="warm">7F</text>
+        <text x="832" y="320" class="head">=&gt;</text>
+      </g>
+      <g class="rain mid c22">
+        <text x="934" y="-300">1</text>
+        <text x="934" y="-280">::</text>
+        <text x="934" y="-260">0x</text>
+        <text x="934" y="-240">A5</text>
+        <text x="934" y="-220">()</text>
+        <text x="934" y="-200">;</text>
+        <text x="934" y="-180">1</text>
+        <text x="934" y="-160">0</text>
+        <text x="934" y="-140">{</text>
+        <text x="934" y="-120">}</text>
+        <text x="934" y="-100">=&gt;</text>
+        <text x="934" y="-80">4B</text>
+        <text x="934" y="-60">&lt;/&gt;</text>
+        <text x="934" y="-40" class="warm">10</text>
+        <text x="934" y="-20" class="warm">C1</text>
+        <text x="934" y="0" class="head">0</text>
+        <text x="934" y="20">1</text>
+        <text x="934" y="40">::</text>
+        <text x="934" y="60">0x</text>
+        <text x="934" y="80">A5</text>
+        <text x="934" y="100">()</text>
+        <text x="934" y="120">;</text>
+        <text x="934" y="140">1</text>
+        <text x="934" y="160">0</text>
+        <text x="934" y="180">{</text>
+        <text x="934" y="200">}</text>
+        <text x="934" y="220">=&gt;</text>
+        <text x="934" y="240">4B</text>
+        <text x="934" y="260">&lt;/&gt;</text>
+        <text x="934" y="280" class="warm">10</text>
+        <text x="934" y="300" class="warm">C1</text>
+        <text x="934" y="320" class="head">0</text>
+      </g>
+      <g class="rain mid c23">
+        <text x="1034" y="-300">0x</text>
+        <text x="1034" y="-280">F4</text>
+        <text x="1034" y="-260">;</text>
+        <text x="1034" y="-240">=&gt;</text>
+        <text x="1034" y="-220">1</text>
+        <text x="1034" y="-200">0</text>
+        <text x="1034" y="-180">AF</text>
+        <text x="1034" y="-160">::</text>
+        <text x="1034" y="-140">[]</text>
+        <text x="1034" y="-120">++</text>
+        <text x="1034" y="-100">7C</text>
+        <text x="1034" y="-80">0</text>
+        <text x="1034" y="-60">1</text>
+        <text x="1034" y="-40" class="warm">{</text>
+        <text x="1034" y="-20" class="warm">}</text>
+        <text x="1034" y="0" class="head">&lt;/&gt;</text>
+        <text x="1034" y="20">0x</text>
+        <text x="1034" y="40">F4</text>
+        <text x="1034" y="60">;</text>
+        <text x="1034" y="80">=&gt;</text>
+        <text x="1034" y="100">1</text>
+        <text x="1034" y="120">0</text>
+        <text x="1034" y="140">AF</text>
+        <text x="1034" y="160">::</text>
+        <text x="1034" y="180">[]</text>
+        <text x="1034" y="200">++</text>
+        <text x="1034" y="220">7C</text>
+        <text x="1034" y="240">0</text>
+        <text x="1034" y="260">1</text>
+        <text x="1034" y="280" class="warm">{</text>
+        <text x="1034" y="300" class="warm">}</text>
+        <text x="1034" y="320" class="head">&lt;/&gt;</text>
+      </g>
+      <g class="rain mid c24">
+        <text x="1130" y="-300">=&gt;</text>
+        <text x="1130" y="-280">()</text>
+        <text x="1130" y="-260">01</text>
+        <text x="1130" y="-240">C9</text>
+        <text x="1130" y="-220">;</text>
+        <text x="1130" y="-200">{</text>
+        <text x="1130" y="-180">}</text>
+        <text x="1130" y="-160">//</text>
+        <text x="1130" y="-140">1</text>
+        <text x="1130" y="-120">0</text>
+        <text x="1130" y="-100">E7</text>
+        <text x="1130" y="-80">!=</text>
+        <text x="1130" y="-60">0x</text>
+        <text x="1130" y="-40" class="warm">1A</text>
+        <text x="1130" y="-20" class="warm">1</text>
+        <text x="1130" y="0" class="head">0</text>
+        <text x="1130" y="20">=&gt;</text>
+        <text x="1130" y="40">()</text>
+        <text x="1130" y="60">01</text>
+        <text x="1130" y="80">C9</text>
+        <text x="1130" y="100">;</text>
+        <text x="1130" y="120">{</text>
+        <text x="1130" y="140">}</text>
+        <text x="1130" y="160">//</text>
+        <text x="1130" y="180">1</text>
+        <text x="1130" y="200">0</text>
+        <text x="1130" y="220">E7</text>
+        <text x="1130" y="240">!=</text>
+        <text x="1130" y="260">0x</text>
+        <text x="1130" y="280" class="warm">1A</text>
+        <text x="1130" y="300" class="warm">1</text>
+        <text x="1130" y="320" class="head">0</text>
+      </g>
+      <g class="rain front c25">
+        <text x="44" y="-300">7F</text>
+        <text x="44" y="-280">=&gt;</text>
+        <text x="44" y="-260">{</text>
+        <text x="44" y="-240">}</text>
+        <text x="44" y="-220">0</text>
+        <text x="44" y="-200">1</text>
+        <text x="44" y="-180" class="warm">&lt;/&gt;</text>
+        <text x="44" y="-160" class="head">;</text>
+        <text x="44" y="-140">0x</text>
+        <text x="44" y="-120">D8</text>
+        <text x="44" y="-100">!=</text>
+        <text x="44" y="-80">[]</text>
+        <text x="44" y="-60">01</text>
+        <text x="44" y="-40" class="warm">E2</text>
+        <text x="44" y="-20" class="warm">1</text>
+        <text x="44" y="0" class="head">0</text>
+        <text x="44" y="20">7F</text>
+        <text x="44" y="40">=&gt;</text>
+        <text x="44" y="60">{</text>
+        <text x="44" y="80">}</text>
+        <text x="44" y="100">0</text>
+        <text x="44" y="120">1</text>
+        <text x="44" y="140" class="warm">&lt;/&gt;</text>
+        <text x="44" y="160" class="head">;</text>
+        <text x="44" y="180">0x</text>
+        <text x="44" y="200">D8</text>
+        <text x="44" y="220">!=</text>
+        <text x="44" y="240">[]</text>
+        <text x="44" y="260">01</text>
+        <text x="44" y="280" class="warm">E2</text>
+        <text x="44" y="300" class="warm">1</text>
+        <text x="44" y="320" class="head">0</text>
+      </g>
+      <g class="rain front c26">
+        <text x="144" y="-300">0x</text>
+        <text x="144" y="-280">F4</text>
+        <text x="144" y="-260">;</text>
+        <text x="144" y="-240">=&gt;</text>
+        <text x="144" y="-220">1</text>
+        <text x="144" y="-200">0</text>
+        <text x="144" y="-180" class="warm">AF</text>
+        <text x="144" y="-160" class="head">::</text>
+        <text x="144" y="-140">[]</text>
+        <text x="144" y="-120">++</text>
+        <text x="144" y="-100">7C</text>
+        <text x="144" y="-80">0</text>
+        <text x="144" y="-60">1</text>
+        <text x="144" y="-40" class="warm">{</text>
+        <text x="144" y="-20" class="warm">}</text>
+        <text x="144" y="0" class="head">&lt;/&gt;</text>
+        <text x="144" y="20">0x</text>
+        <text x="144" y="40">F4</text>
+        <text x="144" y="60">;</text>
+        <text x="144" y="80">=&gt;</text>
+        <text x="144" y="100">1</text>
+        <text x="144" y="120">0</text>
+        <text x="144" y="140" class="warm">AF</text>
+        <text x="144" y="160" class="head">::</text>
+        <text x="144" y="180">[]</text>
+        <text x="144" y="200">++</text>
+        <text x="144" y="220">7C</text>
+        <text x="144" y="240">0</text>
+        <text x="144" y="260">1</text>
+        <text x="144" y="280" class="warm">{</text>
+        <text x="144" y="300" class="warm">}</text>
+        <text x="144" y="320" class="head">&lt;/&gt;</text>
+      </g>
+      <g class="rain front c27">
+        <text x="242" y="-300">1</text>
+        <text x="242" y="-280">::</text>
+        <text x="242" y="-260">0x</text>
+        <text x="242" y="-240">A5</text>
+        <text x="242" y="-220">()</text>
+        <text x="242" y="-200">;</text>
+        <text x="242" y="-180" class="warm">1</text>
+        <text x="242" y="-160" class="head">0</text>
+        <text x="242" y="-140">{</text>
+        <text x="242" y="-120">}</text>
+        <text x="242" y="-100">=&gt;</text>
+        <text x="242" y="-80">4B</text>
+        <text x="242" y="-60">&lt;/&gt;</text>
+        <text x="242" y="-40" class="warm">10</text>
+        <text x="242" y="-20" class="warm">C1</text>
+        <text x="242" y="0" class="head">0</text>
+        <text x="242" y="20">1</text>
+        <text x="242" y="40">::</text>
+        <text x="242" y="60">0x</text>
+        <text x="242" y="80">A5</text>
+        <text x="242" y="100">()</text>
+        <text x="242" y="120">;</text>
+        <text x="242" y="140" class="warm">1</text>
+        <text x="242" y="160" class="head">0</text>
+        <text x="242" y="180">{</text>
+        <text x="242" y="200">}</text>
+        <text x="242" y="220">=&gt;</text>
+        <text x="242" y="240">4B</text>
+        <text x="242" y="260">&lt;/&gt;</text>
+        <text x="242" y="280" class="warm">10</text>
+        <text x="242" y="300" class="warm">C1</text>
+        <text x="242" y="320" class="head">0</text>
+      </g>
+      <g class="rain front c28">
+        <text x="342" y="-300">;</text>
+        <text x="342" y="-280">{</text>
+        <text x="342" y="-260">}</text>
+        <text x="342" y="-240">//</text>
+        <text x="342" y="-220">1</text>
+        <text x="342" y="-200">0</text>
+        <text x="342" y="-180" class="warm">E7</text>
+        <text x="342" y="-160" class="head">!=</text>
+        <text x="342" y="-140">0x</text>
+        <text x="342" y="-120">1A</text>
+        <text x="342" y="-100">1</text>
+        <text x="342" y="-80">0</text>
+        <text x="342" y="-60">=&gt;</text>
+        <text x="342" y="-40" class="warm">()</text>
+        <text x="342" y="-20" class="warm">01</text>
+        <text x="342" y="0" class="head">C9</text>
+        <text x="342" y="20">;</text>
+        <text x="342" y="40">{</text>
+        <text x="342" y="60">}</text>
+        <text x="342" y="80">//</text>
+        <text x="342" y="100">1</text>
+        <text x="342" y="120">0</text>
+        <text x="342" y="140" class="warm">E7</text>
+        <text x="342" y="160" class="head">!=</text>
+        <text x="342" y="180">0x</text>
+        <text x="342" y="200">1A</text>
+        <text x="342" y="220">1</text>
+        <text x="342" y="240">0</text>
+        <text x="342" y="260">=&gt;</text>
+        <text x="342" y="280" class="warm">()</text>
+        <text x="342" y="300" class="warm">01</text>
+        <text x="342" y="320" class="head">C9</text>
+      </g>
+      <g class="rain front c29">
+        <text x="858" y="-300">}</text>
+        <text x="858" y="-280">;</text>
+        <text x="858" y="-260">0x</text>
+        <text x="858" y="-240">FF</text>
+        <text x="858" y="-220">=&gt;</text>
+        <text x="858" y="-200">0</text>
+        <text x="858" y="-180" class="warm">1</text>
+        <text x="858" y="-160" class="head">::</text>
+        <text x="858" y="-140">&lt;/&gt;</text>
+        <text x="858" y="-120">3D</text>
+        <text x="858" y="-100">()</text>
+        <text x="858" y="-80">++</text>
+        <text x="858" y="-60">0A</text>
+        <text x="858" y="-40" class="warm">01</text>
+        <text x="858" y="-20" class="warm">10</text>
+        <text x="858" y="0" class="head">{</text>
+        <text x="858" y="20">}</text>
+        <text x="858" y="40">;</text>
+        <text x="858" y="60">0x</text>
+        <text x="858" y="80">FF</text>
+        <text x="858" y="100">=&gt;</text>
+        <text x="858" y="120">0</text>
+        <text x="858" y="140" class="warm">1</text>
+        <text x="858" y="160" class="head">::</text>
+        <text x="858" y="180">&lt;/&gt;</text>
+        <text x="858" y="200">3D</text>
+        <text x="858" y="220">()</text>
+        <text x="858" y="240">++</text>
+        <text x="858" y="260">0A</text>
+        <text x="858" y="280" class="warm">01</text>
+        <text x="858" y="300" class="warm">10</text>
+        <text x="858" y="320" class="head">{</text>
+      </g>
+      <g class="rain front c30">
+        <text x="958" y="-300">&lt;/&gt;</text>
+        <text x="958" y="-280">0</text>
+        <text x="958" y="-260">1</text>
+        <text x="958" y="-240">0x</text>
+        <text x="958" y="-220">9F</text>
+        <text x="958" y="-200">==</text>
+        <text x="958" y="-180" class="warm">{</text>
+        <text x="958" y="-160" class="head">}</text>
+        <text x="958" y="-140">1</text>
+        <text x="958" y="-120">0</text>
+        <text x="958" y="-100">[]</text>
+        <text x="958" y="-80">;</text>
+        <text x="958" y="-60">=&gt;</text>
+        <text x="958" y="-40" class="warm">B2</text>
+        <text x="958" y="-20" class="warm">11</text>
+        <text x="958" y="0" class="head">00</text>
+        <text x="958" y="20">&lt;/&gt;</text>
+        <text x="958" y="40">0</text>
+        <text x="958" y="60">1</text>
+        <text x="958" y="80">0x</text>
+        <text x="958" y="100">9F</text>
+        <text x="958" y="120">==</text>
+        <text x="958" y="140" class="warm">{</text>
+        <text x="958" y="160" class="head">}</text>
+        <text x="958" y="180">1</text>
+        <text x="958" y="200">0</text>
+        <text x="958" y="220">[]</text>
+        <text x="958" y="240">;</text>
+        <text x="958" y="260">=&gt;</text>
+        <text x="958" y="280" class="warm">B2</text>
+        <text x="958" y="300" class="warm">11</text>
+        <text x="958" y="320" class="head">00</text>
+      </g>
+      <g class="rain front c31">
+        <text x="1058" y="-300">}</text>
+        <text x="1058" y="-280">0</text>
+        <text x="1058" y="-260">1</text>
+        <text x="1058" y="-240">&lt;/&gt;</text>
+        <text x="1058" y="-220">;</text>
+        <text x="1058" y="-200">0x</text>
+        <text x="1058" y="-180" class="warm">D8</text>
+        <text x="1058" y="-160" class="head">!=</text>
+        <text x="1058" y="-140">[]</text>
+        <text x="1058" y="-120">01</text>
+        <text x="1058" y="-100">E2</text>
+        <text x="1058" y="-80">1</text>
+        <text x="1058" y="-60">0</text>
+        <text x="1058" y="-40" class="warm">7F</text>
+        <text x="1058" y="-20" class="warm">=&gt;</text>
+        <text x="1058" y="0" class="head">{</text>
+        <text x="1058" y="20">}</text>
+        <text x="1058" y="40">0</text>
+        <text x="1058" y="60">1</text>
+        <text x="1058" y="80">&lt;/&gt;</text>
+        <text x="1058" y="100">;</text>
+        <text x="1058" y="120">0x</text>
+        <text x="1058" y="140" class="warm">D8</text>
+        <text x="1058" y="160" class="head">!=</text>
+        <text x="1058" y="180">[]</text>
+        <text x="1058" y="200">01</text>
+        <text x="1058" y="220">E2</text>
+        <text x="1058" y="240">1</text>
+        <text x="1058" y="260">0</text>
+        <text x="1058" y="280" class="warm">7F</text>
+        <text x="1058" y="300" class="warm">=&gt;</text>
+        <text x="1058" y="320" class="head">{</text>
+      </g>
+      <g class="rain front c32">
+        <text x="1154" y="-300">&lt;/&gt;</text>
+        <text x="1154" y="-280">0x</text>
+        <text x="1154" y="-260">F4</text>
+        <text x="1154" y="-240">;</text>
+        <text x="1154" y="-220">=&gt;</text>
+        <text x="1154" y="-200">1</text>
+        <text x="1154" y="-180" class="warm">0</text>
+        <text x="1154" y="-160" class="head">AF</text>
+        <text x="1154" y="-140">::</text>
+        <text x="1154" y="-120">[]</text>
+        <text x="1154" y="-100">++</text>
+        <text x="1154" y="-80">7C</text>
+        <text x="1154" y="-60">0</text>
+        <text x="1154" y="-40" class="warm">1</text>
+        <text x="1154" y="-20" class="warm">{</text>
+        <text x="1154" y="0" class="head">}</text>
+        <text x="1154" y="20">&lt;/&gt;</text>
+        <text x="1154" y="40">0x</text>
+        <text x="1154" y="60">F4</text>
+        <text x="1154" y="80">;</text>
+        <text x="1154" y="100">=&gt;</text>
+        <text x="1154" y="120">1</text>
+        <text x="1154" y="140" class="warm">0</text>
+        <text x="1154" y="160" class="head">AF</text>
+        <text x="1154" y="180">::</text>
+        <text x="1154" y="200">[]</text>
+        <text x="1154" y="220">++</text>
+        <text x="1154" y="240">7C</text>
+        <text x="1154" y="260">0</text>
+        <text x="1154" y="280" class="warm">1</text>
+        <text x="1154" y="300" class="warm">{</text>
+        <text x="1154" y="320" class="head">}</text>
+      </g>
+    </g>
+
+    <!-- Subtle Scanline Texture -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#scanlines)" />
+
+    <!-- Center Dark Vignette for Crisp Typography Contrast -->
+    <ellipse cx="600" cy="140" rx="460" ry="128" fill="url(#centerVignette)" />
+
+    <!-- Terminal Corner HUD Brackets -->
+    <g stroke="#F97316" stroke-width="2" fill="none" stroke-opacity="0.7" stroke-linecap="round">
+      <path d="M 24 44 L 24 24 L 44 24" />
+      <path d="M 1156 24 L 1176 24 L 1176 44" />
+      <path d="M 24 236 L 24 256 L 44 256" />
+      <path d="M 1156 256 L 1176 256 L 1176 236" />
+    </g>
+
+    <!-- Top & Bottom Accent Hairlines -->
+    <rect x="340" y="54" width="520" height="1.5" fill="url(#accentLine)" opacity="0.6" />
+    <rect x="430" y="156" width="340" height="2.5" rx="1.25" fill="url(#accentLine)" filter="url(#emberGlow)" class="pulse" />
+    <rect x="340" y="226" width="520" height="1.5" fill="url(#accentLine)" opacity="0.6" />
+
+    <!-- Centered Foreground Typography -->
+    <text x="600" y="132" class="title" filter="url(#titleGlow)">Hezron Llau</text>
+    <text x="600" y="196" class="subtitle">Software Engineering</text>
+  </g>
+
+  <!-- Crisp Outer Red/Orange Frame -->
+  <rect x="2" y="2" width="1196" height="276" rx="16" ry="16" fill="none" stroke="url(#borderGrad)" stroke-width="2" />
+</svg>
